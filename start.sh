@@ -1,5 +1,5 @@
 #!/bin/bash
-# Jalankan DigiLib Laravel di port 8000 (satu-satunya port; tunnel OpenTunnel
+# Jalankan PustakaNusa Laravel di port 8000 (satu-satunya port; tunnel OpenTunnel
 # route "elib" meneruskan ke 127.0.0.1:8000).
 # Pastikan dependensi sudah terpasang (lihat README.md) dan DB sudah di-seed:
 #   php artisan migrate --seed --force

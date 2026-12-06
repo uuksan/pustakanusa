@@ -7,8 +7,6 @@ Vue 3 + Vite**, database SQLite, auth Laravel Sanctum (token).
 > endpoint unduh file mentah**. Buku contoh: 4 karya domain publik tua +
 > 8 karya contoh orisinal, cover gradasi CSS + inisial (bukan cover penerbit).
 
-Versi Python (fallback, jangan dihapus): `~/Projects/elib-ahm-replica`.
-
 ## Stack
 
 - PHP 8.3.6, Laravel 12.74.0, Laravel Sanctum 4.5
@@ -34,7 +32,7 @@ php composer-setup.php --install-dir=/usr/local/bin --filename=composer
 rm -f composer-setup.php
 
 # Dependensi proyek (vendor/ & node_modules/ ada di home, selamat dari restart)
-cd ~/Projects/elib-ahm-laravel
+cd elib-ahm-laravel
 composer install
 npm install
 npm run build
@@ -43,7 +41,7 @@ npm run build
 ## Menjalankan
 
 ```bash
-cd ~/Projects/elib-ahm-laravel
+cd elib-ahm-laravel
 php artisan migrate --seed --force   # sekali saja / setelah reset DB
 php artisan serve --host=127.0.0.1 --port=8000
 # atau: bash start.sh
