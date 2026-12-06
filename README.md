@@ -32,7 +32,7 @@ php composer-setup.php --install-dir=/usr/local/bin --filename=composer
 rm -f composer-setup.php
 
 # Dependensi proyek (vendor/ & node_modules/ ada di home, selamat dari restart)
-cd elib-ahm-laravel
+cd pustakanusa
 composer install
 npm install
 npm run build
@@ -41,7 +41,7 @@ npm run build
 ## Menjalankan
 
 ```bash
-cd elib-ahm-laravel
+cd pustakanusa
 php artisan migrate --seed --force   # sekali saja / setelah reset DB
 php artisan serve --host=127.0.0.1 --port=8000
 # atau: bash start.sh
